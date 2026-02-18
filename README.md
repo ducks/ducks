@@ -30,19 +30,18 @@ observability infrastructure, and distributed systems.
 
 ## recent projects
 
-### Lok - Multi-LLM Orchestration
+### llm-mux - LLM Multiplexer
 
-Local orchestration layer for coordinating multiple LLM backends:
+Route prompts to multiple LLM backends, run them in parallel, and orchestrate multi-step workflows:
 
-- Run prompts across Claude, Codex, Gemini, Ollama in parallel
-- Built-in tasks for code review, security audits, N+1 detection
+- CLI and HTTP backends (Claude, Codex, Gemini, Ollama, OpenAI-compatible APIs)
+- Parallel, first, and fallback execution modes per role
 - Declarative TOML workflows with step dependencies and variable interpolation
-- Codebase context detection to reduce false positives
-- Conductor mode for LLM-driven backend selection
+- Shell, query, apply, and store step types
+- Ecosystem memory: persist and query LLM analysis across projects via SQLite
 
-[repo](https://github.com/ducks/lok)
-[crates.io](https://crates.io/crates/lokomotiv)
-[blog post](https://jakegoldsborough.com/blog/2026/introducing-lok-multi-llm-orchestration/)
+[repo](https://github.com/ducks/llm-mux)
+[crates.io](https://crates.io/crates/llm-mux)
 
 ### Scrob - Self-Hosted Music Scrobbling
 
