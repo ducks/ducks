@@ -30,58 +30,6 @@ observability infrastructure, and distributed systems.
 
 ## recent projects
 
-### llm-mux - LLM Multiplexer
-
-Route prompts to multiple LLM backends, run them in parallel, and orchestrate multi-step workflows:
-
-- CLI and HTTP backends (Claude, Codex, Gemini, Ollama, OpenAI-compatible APIs)
-- Parallel, first, and fallback execution modes per role
-- Declarative TOML workflows with step dependencies and variable interpolation
-- Shell, query, apply, and store step types
-- Ecosystem memory: persist and query LLM analysis across projects via SQLite
-
-[repo](https://github.com/ducks/llm-mux)
-[crates.io](https://crates.io/crates/llm-mux)
-
-### Scrob - Self-Hosted Music Scrobbling
-
-Self-hosted alternative to Last.fm with public profile pages:
-
-- Built with Rust, Axum, and PostgreSQL
-- Token-based authentication with bcrypt password hashing
-- RESTful API for submitting scrobbles from music players
-- Public profile pages showing listening history and stats
-- Embedded migrations via sqlx
-- Designed for single-user or small community deployment
-
-[repo](https://github.com/ducks/scrob)
-[blog post](https://jakegoldsborough.com/blog/2026/building-scrob-self-hosted-scrobbling/)
-
-### pond-nix - Declarative VPS Infrastructure
-
-NixOS-based infrastructure management for personal services:
-
-- Manages Gitea, Woodpecker CI, Scrob, GoatCounter (3 instances), Caddy
-- Fully declarative configuration with atomic rollbacks
-- Reproducible builds and deployments via Nix
-- Service definitions in version control
-- Simple deployment: `nixos-rebuild switch`
-- Migration from manual systemd setup to declarative NixOS
-
-[repo](https://github.com/ducks/pond-nix)
-[blog post](https://jakegoldsborough.com/blog/2026/real-declarative-infrastructure-nixos/)
-
-### Jobchain - Verifiable Employment Credentials
-
-Signed by employers, verified by anyone. CLI for issuing and verifying W3C Verifiable Credentials:
-
-- Ed25519 signatures with did:web issuer identity
-- Issue, amend, and verify employment credentials
-- Static-site wallet generator for hosting credentials anywhere
-- No blockchain — DNS and public key crypto, same as HTTPS
-
-[repo](https://github.com/ducks/jobchain)
-
 ### claux - Terminal AI Coding Assistant
 
 A terminal-based AI coding assistant written in Rust:
@@ -107,6 +55,44 @@ Takes an idea, debates it across AI models, creates specs, and implements:
 
 [repo](https://github.com/ducks/finna)
 [crates.io](https://crates.io/crates/finna)
+
+### llm-mux - LLM Multiplexer
+
+Route prompts to multiple LLM backends, run them in parallel, and orchestrate multi-step workflows:
+
+- CLI and HTTP backends (Claude, Codex, Gemini, Ollama, OpenAI-compatible APIs)
+- Parallel, first, and fallback execution modes per role
+- Declarative TOML workflows with step dependencies and variable interpolation
+- Shell, query, apply, and store step types
+- Ecosystem memory: persist and query LLM analysis across projects via SQLite
+
+[repo](https://github.com/ducks/llm-mux)
+[crates.io](https://crates.io/crates/llm-mux)
+
+### pond-nix - Declarative VPS Infrastructure
+
+NixOS-based infrastructure management for personal services:
+
+- Manages Gitea, Woodpecker CI, Scrob, GoatCounter (3 instances), Caddy
+- Fully declarative configuration with atomic rollbacks
+- Reproducible builds and deployments via Nix
+- Service definitions in version control
+- Simple deployment: `nixos-rebuild switch`
+- Migration from manual systemd setup to declarative NixOS
+
+[repo](https://github.com/ducks/pond-nix)
+[blog post](https://jakegoldsborough.com/blog/2026/real-declarative-infrastructure-nixos/)
+
+### Jobchain - Verifiable Employment Credentials
+
+Signed by employers, verified by anyone. CLI for issuing and verifying W3C Verifiable Credentials:
+
+- Ed25519 signatures with did:web issuer identity
+- Issue, amend, and verify employment credentials
+- Static-site wallet generator for hosting credentials anywhere
+- No blockchain -- DNS and public key crypto, same as HTTPS
+
+[repo](https://github.com/ducks/jobchain)
 
 ### JOBL + SRG - Structured Resume Tooling
 
