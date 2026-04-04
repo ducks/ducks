@@ -71,6 +71,43 @@ NixOS-based infrastructure management for personal services:
 [repo](https://github.com/ducks/pond-nix)
 [blog post](https://jakegoldsborough.com/blog/2026/real-declarative-infrastructure-nixos/)
 
+### Jobchain - Verifiable Employment Credentials
+
+Signed by employers, verified by anyone. CLI for issuing and verifying W3C Verifiable Credentials:
+
+- Ed25519 signatures with did:web issuer identity
+- Issue, amend, and verify employment credentials
+- Static-site wallet generator for hosting credentials anywhere
+- No blockchain — DNS and public key crypto, same as HTTPS
+
+[repo](https://github.com/ducks/jobchain)
+
+### claux - Terminal AI Coding Assistant
+
+A terminal-based AI coding assistant written in Rust:
+
+- Streaming chat with tool execution (Read, Write, Edit, Bash, Agent, etc.)
+- Multi-provider support (Anthropic, OpenAI, Ollama, any OpenAI-compatible endpoint)
+- Session persistence, compaction, and model switching mid-conversation
+- Interactive permissions with per-session allow-listing
+- Full-screen TUI mode with markdown rendering
+- OAuth support, cost tracking, sub-agents
+
+[repo](https://github.com/ducks/claux)
+[crates.io](https://crates.io/crates/claux)
+
+### finna - Multi-Model Debate and Implement
+
+Takes an idea, debates it across AI models, creates specs, and implements:
+
+- Debate stage: multiple models independently analyze an idea
+- Consensus: synthesize proposals into a unified approach
+- Spec: generate detailed implementation specs for each step
+- Implement: models propose edits, applied as feature branches
+
+[repo](https://github.com/ducks/finna)
+[crates.io](https://crates.io/crates/finna)
+
 ### JOBL + SRG - Structured Resume Tooling
 
 A TOML-based resume format with strict validation and static generation:
@@ -84,35 +121,6 @@ A TOML-based resume format with strict validation and static generation:
 [JOBL repo](https://github.com/ducks/JOBL)
 [SRG repo](https://github.com/ducks/SRG)
 
-### Yaks - Virtual Currency for Discourse
-
-A Discourse plugin implementing spendable in-forum currency:
-
-- Topic pinning, boosting, and custom flair purchases
-- Background jobs for transaction processing
-- Integration with Discourse's user system and permissions
-- Custom admin interface for currency management
-
-[repo](https://github.com/ducks/discourse-yaks)
-[part 1](https://jakegoldsborough.com/blog/2025/building-yaks-virtual-currency-part-1/)
-[part 2](https://jakegoldsborough.com/blog/2025/building-yaks-virtual-currency-part-2/)
-[part 3](https://jakegoldsborough.com/blog/2025/building-yaks-virtual-currency-part-3/)
-[part 4](https://jakegoldsborough.com/blog/2025/building-yaks-virtual-currency-part-4/)
-
-### Shelltrax - TUI Music Player
-
-Lightweight terminal-based music player inspired by cmus:
-
-- Smart metadata handling with directory-based album grouping
-- Filename fallbacks for missing ID3 tags
-- ZIP import for extracting albums from compressed files
-- Search functionality with fuzzy matching
-- Playback controls with autoplay and repeat modes
-- macOS compatibility
-
-[repo](https://github.com/ducks/shelltrax)
-[blog post](https://jakegoldsborough.com/blog/2025/introducing-shelltrax/)
-
 ### Shellcast - TUI Podcast Player
 
 Terminal-based podcast player with RSS/Atom feed support:
@@ -120,8 +128,6 @@ Terminal-based podcast player with RSS/Atom feed support:
 - Built with ratatui and crossterm
 - Podcast discovery via gpodder.net integration
 - Episode playback with ALSA/CPAL audio backend
-- Feed refresh and episode tracking
-- Pause/resume with proper state management
 - Persistent library storage
 
 [repo](https://github.com/ducks/shellcast)
