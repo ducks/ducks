@@ -2,129 +2,148 @@
 
 # whoami
 
-Software engineer who enjoys working on developer tooling, backend services,
-observability infrastructure, and distributed systems.
+Software engineer working mostly on AI agent tooling and self-hosted,
+own-your-stack infrastructure. I like building small, sharp tools in Rust,
+owning every layer of my own systems, and writing about what breaks along the
+way.
+
+I write regularly at [jakegoldsborough.com](https://jakegoldsborough.com).
 
 
 ## tech
 
 <div>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="100" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="100" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" width="100" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="100" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original-wordmark.svg" width="100" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="100" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rails/rails-plain-wordmark.svg" width="100" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" width="100" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" width="100" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" width="100" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="100" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" width="100" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="100" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" width="100" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" width="100" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="100" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="100" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg" width="100" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original-wordmark.svg" width="100" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original-wordmark.svg" width="100" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" width="100" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-plain-wordmark.svg" width="100" />
 </div>
 
-## recent projects
 
-### claux - Terminal AI Coding Assistant
+## AI agent tooling
 
-A terminal-based AI coding assistant written in Rust:
+I build the layer between models and real work: harnesses, orchestration,
+evaluation, and the plumbing that lets agents contribute to real codebases.
 
-- Streaming chat with tool execution (Read, Write, Edit, Bash, Agent, etc.)
-- Multi-provider support (Anthropic, OpenAI, Ollama, any OpenAI-compatible endpoint)
-- Session persistence, compaction, and model switching mid-conversation
-- Interactive permissions with per-session allow-listing
-- Full-screen TUI mode with markdown rendering
-- OAuth support, cost tracking, sub-agents
+### claux — terminal agent harness
 
-[repo](https://github.com/ducks/claux)
-[crates.io](https://crates.io/crates/claux)
+A Rust terminal agent harness for multi-provider models: tools, permissions,
+sessions, cost tracking, and isolated evaluations. Built from scratch to
+understand agent mechanics from the inside.
 
-### finna - Multi-Model Debate and Implement
+[repo](https://github.com/ducks/claux) ·
+[crates.io](https://crates.io/crates/claux) ·
+[writeup](https://jakegoldsborough.com/blog/2026/rewriting-claude-code-in-rust-with-claude/)
 
-Takes an idea, debates it across AI models, creates specs, and implements:
+### llm-mux — LLM multiplexer & workflow runner
 
-- Debate stage: multiple models independently analyze an idea
-- Consensus: synthesize proposals into a unified approach
-- Spec: generate detailed implementation specs for each step
-- Implement: models propose edits, applied as feature branches
+Route prompts to multiple backends and orchestrate multi-step workflows.
+Declarative TOML workflows, parallel/first/fallback execution, apply-and-verify
+steps. The reproducible "Makefile for LLMs."
 
-[repo](https://github.com/ducks/finna)
-[crates.io](https://crates.io/crates/finna)
+[repo](https://github.com/ducks/llm-mux) ·
+[writeup](https://jakegoldsborough.com/blog/2026/llm-mux-workflow-orchestration/)
 
-### llm-mux - LLM Multiplexer
+### replaybook — durable infrastructure-agent evaluation
 
-Route prompts to multiple LLM backends, run them in parallel, and orchestrate multi-step workflows:
+Evaluate infrastructure agents against isolated, stateful incidents and verify
+their repairs survive a restart and a full host reboot.
 
-- CLI and HTTP backends (Claude, Codex, Gemini, Ollama, OpenAI-compatible APIs)
-- Parallel, first, and fallback execution modes per role
-- Declarative TOML workflows with step dependencies and variable interpolation
-- Shell, query, apply, and store step types
-- Ecosystem memory: persist and query LLM analysis across projects via SQLite
+[repo](https://github.com/ducks/replaybook) ·
+[writeup](https://jakegoldsborough.com/blog/2026/evaluating-infrastructure-agents-in-running-systems/)
 
-[repo](https://github.com/ducks/llm-mux)
-[crates.io](https://crates.io/crates/llm-mux)
+### skillz — a package manager for agent skills
 
-### pond-nix - Declarative VPS Infrastructure
+Install, share, and manage skills for Claude Code and Codex.
 
-NixOS-based infrastructure management for personal services:
+[repo](https://github.com/ducks/skillz) ·
+[writeup](https://jakegoldsborough.com/blog/2026/skillz-package-manager-for-claude-skills/)
 
-- Manages Gitea, Woodpecker CI, Scrob, GoatCounter (3 instances), Caddy
-- Fully declarative configuration with atomic rollbacks
-- Reproducible builds and deployments via Nix
-- Service definitions in version control
-- Simple deployment: `nixos-rebuild switch`
-- Migration from manual systemd setup to declarative NixOS
 
-[repo](https://github.com/ducks/pond-nix)
-[blog post](https://jakegoldsborough.com/blog/2026/real-declarative-infrastructure-nixos/)
+## Self-hosted, own-your-stack
 
-### Jobchain - Verifiable Employment Credentials
+Tools for owning every layer of your own systems: capture, index, publish,
+infrastructure.
 
-Signed by employers, verified by anyone. CLI for issuing and verifying W3C Verifiable Credentials:
+### raft — a knowledge graph over your notes and repos
 
-- Ed25519 signatures with did:web issuer identity
-- Issue, amend, and verify employment credentials
-- Static-site wallet generator for hosting credentials anywhere
-- No blockchain -- DNS and public key crypto, same as HTTPS
+A personal knowledge graph grown from your markdown notes and git repos.
+Queryable from the CLI, walkable by agents over MCP. Deterministic, read-only,
+and fused with git history.
 
-[repo](https://github.com/ducks/jobchain)
+[repo](https://github.com/ducks/raft) ·
+[writeup](https://jakegoldsborough.com/blog/2026/raft-a-graph-over-the-plain-text-log/)
 
-### JOBL + SRG - Structured Resume Tooling
+### webstead — federated personal site platform
 
-A TOML-based resume format with strict validation and static generation:
+A federated personal-site platform with built-in ActivityPub and threaded
+conversations. "Discourse for one person."
 
-- **JOBL**: Structured resume specification with version-aware parsing
-- Type-safe validation with comprehensive error reporting
-- Portable `.jobl` files for version control and collaboration
-- **SRG**: Static generator converting JOBL to HTML and PDF
-- Clean, professional templates optimized for screen and print
+[repo](https://github.com/ducks/webstead)
 
-[JOBL repo](https://github.com/ducks/JOBL)
-[SRG repo](https://github.com/ducks/SRG)
+### pond-nix — declarative VPS infrastructure
 
-### Shellcast - TUI Podcast Player
+The NixOS config for my VPS: Gitea, GoatCounter, Caddy, and a growing set of
+small self-hosted services, all declarative with atomic rollbacks.
 
-Terminal-based podcast player with RSS/Atom feed support:
+[repo](https://github.com/ducks/pond-nix) ·
+[writeup](https://jakegoldsborough.com/blog/2026/real-declarative-infrastructure-nixos/)
 
-- Built with ratatui and crossterm
-- Podcast discovery via gpodder.net integration
-- Episode playback with ALSA/CPAL audio backend
-- Persistent library storage
+### lemma — a language-course compiler
 
-[repo](https://github.com/ducks/shellcast)
+Turns structured language data (YAML) into lessons and Anki decks.
+Language-agnostic: every language is data, not code.
+
+[repo](https://github.com/ducks/lemma) ·
+[writeup](https://jakegoldsborough.com/blog/2026/lemma-a-language-course-compiler/)
+
+
+## Software that doesn't have to justify itself
+
+Some things I build because they're funny, or beautiful, or just to see if they
+work. [Here's why.](https://jakegoldsborough.com/blog/2026/software-doesnt-have-to-justify-itself/)
+
+### petri — Conway's Game of Life inside n8n
+
+An artificial-life experiment where n8n is the physics engine, the database,
+the display, and a resident Victorian naturalist filing field reports.
+
+[repo](https://github.com/ducks/petri) ·
+[writeup](https://jakegoldsborough.com/blog/2026/petri-conways-game-of-ai-life-in-n8n/)
+
+### glow — give your coding agent a physical presence
+
+Drive a VIA/QMK keyboard's RGB from the host, so a big button on my desk glows
+with whatever the agent is doing. No firmware flash.
+
+[repo](https://github.com/ducks/glow) ·
+[writeup](https://jakegoldsborough.com/blog/2026/glow-the-big-button-that-glows-with-claude/)
+
+### schrödinger's life — a creature that dies when unobserved
+
+A collective website whose creature is alive only while someone is watching it.
+When the last observer leaves, it dies permanently.
+
+[repo](https://github.com/ducks/schrodingers-life) ·
+[writeup](https://jakegoldsborough.com/blog/2026/schrodingers-life-website-dies-when-nobody-is-looking/)
+
 
 ## Interests
 
-- Rust (TUI development, audio processing, systems programming)
-- TypeScript, Node.js
-- Ruby on Rails & Discourse plugin development
-- Systems design & distributed systems
-- Observability & monitoring (Prometheus, metrics exporters)
-- Infrastructure automation (Docker, CI/CD, Makefiles)
-- Developer tooling & CLI applications
-- Music metadata standards (ID3, RSS/Atom feeds)
+- Rust: CLIs, TUIs, systems programming, small sharp tools
+- AI agent tooling: harnesses, orchestration, evaluation, MCP
+- Self-hosting and declarative infrastructure (NixOS)
+- The open, own-your-stack web (ActivityPub, POSSE)
+- Writing about the process, failures included
+
+More at [jakegoldsborough.com](https://jakegoldsborough.com) ·
+[all repos](https://github.com/ducks?tab=repositories).
