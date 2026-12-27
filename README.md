@@ -1,5 +1,7 @@
 <link rel="me" href="https://hachyderm.io/@ducks" />
 
+![On the Pond — a living flock below Mount Hood](https://raw.githubusercontent.com/ducks/on-the-pond/main/lake/pond.gif)
+
 # whoami
 
 Software engineer working mostly on AI agent tooling and self-hosted,
