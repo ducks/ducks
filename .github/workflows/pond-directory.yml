@@ -1,0 +1,89 @@
+name: Refresh duck directory
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 11 * * *'
+permissions: {}
+concurrency:
+  group: pond-directory
+  cancel-in-progress: false
+
+jobs:
+  directory:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      head: ${{ steps.render.outputs.head }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          path: profile
+          persist-credentials: false
+      # Only the reviewed renderer gets built. Read lake data from the latest census.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ducks/on-the-pond
+          ref: 8753bfc3ddd22be4e51afd254d982c2058692c7f
+          path: tool
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ducks/on-the-pond
+          ref: main
+          path: data
+          sparse-checkout: lake
+          persist-credentials: false
+      - run: cargo build --locked --release
+        working-directory: tool
+      - id: render
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api --paginate --slurp 'users/ducks/followers?per_page=100' |
+            tool/target/release/on-the-pond --dir data/lake directory --account ducks --profile profile/README.md > README.md
+          if cmp -s profile/README.md README.md; then
+            echo 'Directory is current'
+            exit 0
+          fi
+          echo "head=$(git -C profile rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: steps.render.outputs.head != ''
+        with:
+          name: profile-readme
+          path: README.md
+          if-no-files-found: error
+          retention-days: 1
+
+  record:
+    needs: directory
+    if: needs.directory.outputs.head != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: profile-readme
+      - name: Update only README at the reviewed tip
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: ${{ needs.directory.outputs.head }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s README.md && test ! -L README.md || exit 1
+          base64 -w0 README.md | jq -Rs '{
+            query:"mutation Directory($input:CreateCommitOnBranchInput!){createCommitOnBranch(input:$input){commit{oid}}}",
+            variables:{input:{
+              branch:{repositoryNameWithOwner:env.GITHUB_REPOSITORY,branchName:"main"},
+              expectedHeadOid:env.EXPECTED,
+              message:{headline:"Refresh pond lineages"},
+              fileChanges:{additions:[{path:"README.md",contents:.}]}
+            }}
+          }' | gh api graphql --input - | jq -er '.data.createCommitOnBranch.commit.oid'
