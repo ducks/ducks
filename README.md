@@ -5,16 +5,16 @@
 <!-- pond:directory:start -->
 
 <details>
-<summary><strong>Find your duck</strong> · 27 lineages · Day 005</summary>
+<summary><strong>Find your duck</strong> · 27 lineages · Day 006</summary>
 
 Follow **ducks** to add an egg at the next daily census. Expand your name to see your duck’s genes and family tree.
 
 _This directory lists current followers. Your username and specimen number remain in public Git history if you unfollow._
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/77027317?s=48" width="22" height="22" alt=""> <strong>apolosan</strong> · <code>#009</code> Reedrunner · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/77027317?s=48" width="22" height="22" alt=""> <strong>apolosan</strong> · <code>#009</code> Reedrunner · Adult</summary>
 
-[GitHub profile](https://github.com/apolosan) · Shallows · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/apolosan) · Shallows · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#009 Reedrunner` · Generation 1
 
@@ -23,20 +23,22 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/71438?s=48" width="22" height="22" alt=""> <strong>arcanez</strong> · <code>#005</code> Foxglove · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/71438?s=48" width="22" height="22" alt=""> <strong>arcanez</strong> · <code>#005</code> Foxglove · Adult</summary>
 
-[GitHub profile](https://github.com/arcanez) · Shallows · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/arcanez) · Shallows · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#005 Foxglove` · Generation 1
 
 **Genome** · plumage `25` · crest `de` · wing `39` · habitat `f3` · longevity `05`
 
+**Offspring** · 1 total · Latest first · `#029 Reedrunner`
+
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/5354129?s=48" width="22" height="22" alt=""> <strong>corvinux</strong> · <code>#014</code> Mooncap · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/5354129?s=48" width="22" height="22" alt=""> <strong>corvinux</strong> · <code>#014</code> Mooncap · Adult</summary>
 
-[GitHub profile](https://github.com/corvinux) · Marsh · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/corvinux) · Marsh · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#014 Mooncap` · Generation 1
 
@@ -45,9 +47,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/78547?s=48" width="22" height="22" alt=""> <strong>doy</strong> · <code>#010</code> Common Mallard · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/78547?s=48" width="22" height="22" alt=""> <strong>doy</strong> · <code>#010</code> Common Mallard · Adult</summary>
 
-[GitHub profile](https://github.com/doy) · Cove · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/doy) · Cove · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#010 Common Mallard` · Generation 1
 
@@ -56,9 +58,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/46356631?s=48" width="22" height="22" alt=""> <strong>Dvurechensky</strong> · <code>#025</code> Honeywing · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/46356631?s=48" width="22" height="22" alt=""> <strong>Dvurechensky</strong> · <code>#025</code> Honeywing · Adult</summary>
 
-[GitHub profile](https://github.com/Dvurechensky) · Shallows · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/Dvurechensky) · Shallows · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#025 Honeywing` · Generation 1
 
@@ -67,9 +69,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/47717?s=48" width="22" height="22" alt=""> <strong>dylanwh</strong> · <code>#024</code> Common Mallard · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/47717?s=48" width="22" height="22" alt=""> <strong>dylanwh</strong> · <code>#024</code> Common Mallard · Adult</summary>
 
-[GitHub profile](https://github.com/dylanwh) · Cove · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/dylanwh) · Cove · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#024 Common Mallard` · Generation 1
 
@@ -78,9 +80,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/193357334?s=48" width="22" height="22" alt=""> <strong>Eikonsphere</strong> · <code>#026</code> Emberbill · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/193357334?s=48" width="22" height="22" alt=""> <strong>Eikonsphere</strong> · <code>#026</code> Emberbill · Adult</summary>
 
-[GitHub profile](https://github.com/Eikonsphere) · Inlet · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/Eikonsphere) · Inlet · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#026 Emberbill` · Generation 1
 
@@ -89,9 +91,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/25045188?s=48" width="22" height="22" alt=""> <strong>enterstudio</strong> · <code>#001</code> Foxglove · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/25045188?s=48" width="22" height="22" alt=""> <strong>enterstudio</strong> · <code>#001</code> Foxglove · Adult</summary>
 
-[GitHub profile](https://github.com/enterstudio) · Inlet · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/enterstudio) · Inlet · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#001 Foxglove` · Generation 1
 
@@ -100,9 +102,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/1031101?s=48" width="22" height="22" alt=""> <strong>eriksjoblom</strong> · <code>#011</code> Foxglove · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/1031101?s=48" width="22" height="22" alt=""> <strong>eriksjoblom</strong> · <code>#011</code> Foxglove · Adult</summary>
 
-[GitHub profile](https://github.com/eriksjoblom) · Cove · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/eriksjoblom) · Cove · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#011 Foxglove` · Generation 1
 
@@ -111,20 +113,22 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/45159?s=48" width="22" height="22" alt=""> <strong>gphat</strong> · <code>#008</code> Common Mallard · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/45159?s=48" width="22" height="22" alt=""> <strong>gphat</strong> · <code>#008</code> Common Mallard · Adult</summary>
 
-[GitHub profile](https://github.com/gphat) · Shallows · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/gphat) · Shallows · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#008 Common Mallard` · Generation 1
 
 **Genome** · plumage `e0` · crest `63` · wing `ff` · habitat `7b` · longevity `a9`
 
+**Offspring** · 1 total · Latest first · `#028 Common Mallard`
+
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/339062?s=48" width="22" height="22" alt=""> <strong>holophrastic</strong> · <code>#019</code> Foxglove · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/339062?s=48" width="22" height="22" alt=""> <strong>holophrastic</strong> · <code>#019</code> Foxglove · Adult</summary>
 
-[GitHub profile](https://github.com/holophrastic) · Cove · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/holophrastic) · Cove · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#019 Foxglove` · Generation 1
 
@@ -133,9 +137,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/1032146?s=48" width="22" height="22" alt=""> <strong>iTommyLee</strong> · <code>#018</code> Raincrest · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/1032146?s=48" width="22" height="22" alt=""> <strong>iTommyLee</strong> · <code>#018</code> Raincrest · Adult</summary>
 
-[GitHub profile](https://github.com/iTommyLee) · Shallows · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/iTommyLee) · Shallows · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#018 Raincrest` · Generation 1
 
@@ -144,20 +148,22 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/26282237?s=48" width="22" height="22" alt=""> <strong>jrmy911</strong> · <code>#023</code> Reedrunner · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/26282237?s=48" width="22" height="22" alt=""> <strong>jrmy911</strong> · <code>#023</code> Reedrunner · Adult</summary>
 
-[GitHub profile](https://github.com/jrmy911) · Cove · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/jrmy911) · Cove · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#023 Reedrunner` · Generation 1
 
 **Genome** · plumage `fb` · crest `18` · wing `a4` · habitat `e0` · longevity `db`
 
+**Offspring** · 1 total · Latest first · `#029 Reedrunner`
+
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/21035?s=48" width="22" height="22" alt=""> <strong>jshirley</strong> · <code>#015</code> Honeywing · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/21035?s=48" width="22" height="22" alt=""> <strong>jshirley</strong> · <code>#015</code> Honeywing · Adult</summary>
 
-[GitHub profile](https://github.com/jshirley) · Cove · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/jshirley) · Cove · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#015 Honeywing` · Generation 1
 
@@ -166,9 +172,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/459099?s=48" width="22" height="22" alt=""> <strong>Julian88Tex</strong> · <code>#021</code> Emberbill · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/459099?s=48" width="22" height="22" alt=""> <strong>Julian88Tex</strong> · <code>#021</code> Emberbill · Adult</summary>
 
-[GitHub profile](https://github.com/Julian88Tex) · Shallows · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/Julian88Tex) · Shallows · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#021 Emberbill` · Generation 1
 
@@ -179,7 +185,7 @@ _This directory lists current followers. Your username and specimen number remai
 <details>
 <summary><img src="https://avatars.githubusercontent.com/u/291716451?s=48" width="22" height="22" alt=""> <strong>KeiosStarqua</strong> · <code>#027</code> Honeywing · Duckling</summary>
 
-[GitHub profile](https://github.com/KeiosStarqua) · Shallows · Introduced on day 4 · Age 1d
+[GitHub profile](https://github.com/KeiosStarqua) · Shallows · Introduced on day 4 · Age 2d
 
 **Ancestry** · `#000 Common Mallard` → `#027 Honeywing` · Generation 1
 
@@ -188,9 +194,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/15386777?s=48" width="22" height="22" alt=""> <strong>Liam-Mackey</strong> · <code>#020</code> Reedrunner · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/15386777?s=48" width="22" height="22" alt=""> <strong>Liam-Mackey</strong> · <code>#020</code> Reedrunner · Adult</summary>
 
-[GitHub profile](https://github.com/Liam-Mackey) · Cove · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/Liam-Mackey) · Cove · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#020 Reedrunner` · Generation 1
 
@@ -199,9 +205,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/6718356?s=48" width="22" height="22" alt=""> <strong>mattcsnyder</strong> · <code>#004</code> Emberbill · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/6718356?s=48" width="22" height="22" alt=""> <strong>mattcsnyder</strong> · <code>#004</code> Emberbill · Adult</summary>
 
-[GitHub profile](https://github.com/mattcsnyder) · Marsh · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/mattcsnyder) · Marsh · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#004 Emberbill` · Generation 1
 
@@ -210,9 +216,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/6673982?s=48" width="22" height="22" alt=""> <strong>MichalPaszkiewicz</strong> · <code>#017</code> Emberbill · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/6673982?s=48" width="22" height="22" alt=""> <strong>MichalPaszkiewicz</strong> · <code>#017</code> Emberbill · Adult</summary>
 
-[GitHub profile](https://github.com/MichalPaszkiewicz) · Marsh · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/MichalPaszkiewicz) · Marsh · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#017 Emberbill` · Generation 1
 
@@ -221,9 +227,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/39840?s=48" width="22" height="22" alt=""> <strong>perigrin</strong> · <code>#002</code> Mooncap · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/39840?s=48" width="22" height="22" alt=""> <strong>perigrin</strong> · <code>#002</code> Mooncap · Adult</summary>
 
-[GitHub profile](https://github.com/perigrin) · Inlet · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/perigrin) · Inlet · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#002 Mooncap` · Generation 1
 
@@ -232,20 +238,22 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/1031094?s=48" width="22" height="22" alt=""> <strong>sbean</strong> · <code>#016</code> Honeywing · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/1031094?s=48" width="22" height="22" alt=""> <strong>sbean</strong> · <code>#016</code> Honeywing · Adult</summary>
 
-[GitHub profile](https://github.com/sbean) · Marsh · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/sbean) · Marsh · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#016 Honeywing` · Generation 1
 
 **Genome** · plumage `be` · crest `4b` · wing `8c` · habitat `a5` · longevity `a1`
 
+**Offspring** · 1 total · Latest first · `#028 Common Mallard`
+
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/6145422?s=48" width="22" height="22" alt=""> <strong>seriousben</strong> · <code>#013</code> Common Mallard · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/6145422?s=48" width="22" height="22" alt=""> <strong>seriousben</strong> · <code>#013</code> Common Mallard · Adult</summary>
 
-[GitHub profile](https://github.com/seriousben) · Inlet · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/seriousben) · Inlet · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#013 Common Mallard` · Generation 1
 
@@ -254,9 +262,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/43516554?s=48" width="22" height="22" alt=""> <strong>standardgalactic</strong> · <code>#003</code> Mistling · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/43516554?s=48" width="22" height="22" alt=""> <strong>standardgalactic</strong> · <code>#003</code> Mistling · Adult</summary>
 
-[GitHub profile](https://github.com/standardgalactic) · Inlet · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/standardgalactic) · Inlet · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#003 Mistling` · Generation 1
 
@@ -265,9 +273,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/45678?s=48" width="22" height="22" alt=""> <strong>stevan</strong> · <code>#012</code> Common Mallard · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/45678?s=48" width="22" height="22" alt=""> <strong>stevan</strong> · <code>#012</code> Common Mallard · Adult</summary>
 
-[GitHub profile](https://github.com/stevan) · Marsh · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/stevan) · Marsh · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#012 Common Mallard` · Generation 1
 
@@ -276,9 +284,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/4859128?s=48" width="22" height="22" alt=""> <strong>thedayisntgray</strong> · <code>#022</code> Reedrunner · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/4859128?s=48" width="22" height="22" alt=""> <strong>thedayisntgray</strong> · <code>#022</code> Reedrunner · Adult</summary>
 
-[GitHub profile](https://github.com/thedayisntgray) · Marsh · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/thedayisntgray) · Marsh · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#022 Reedrunner` · Generation 1
 
@@ -287,9 +295,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/10525549?s=48" width="22" height="22" alt=""> <strong>trentschnee</strong> · <code>#006</code> Foxglove · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/10525549?s=48" width="22" height="22" alt=""> <strong>trentschnee</strong> · <code>#006</code> Foxglove · Adult</summary>
 
-[GitHub profile](https://github.com/trentschnee) · Inlet · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/trentschnee) · Inlet · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#006 Foxglove` · Generation 1
 
@@ -298,9 +306,9 @@ _This directory lists current followers. Your username and specimen number remai
 </details>
 
 <details>
-<summary><img src="https://avatars.githubusercontent.com/u/24368914?s=48" width="22" height="22" alt=""> <strong>yigitm</strong> · <code>#007</code> Foxglove · Duckling</summary>
+<summary><img src="https://avatars.githubusercontent.com/u/24368914?s=48" width="22" height="22" alt=""> <strong>yigitm</strong> · <code>#007</code> Foxglove · Adult</summary>
 
-[GitHub profile](https://github.com/yigitm) · Cove · Introduced on day 1 · Age 4d
+[GitHub profile](https://github.com/yigitm) · Cove · Introduced on day 1 · Age 5d
 
 **Ancestry** · `#000 Common Mallard` → `#007 Foxglove` · Generation 1
 
